@@ -1,0 +1,28 @@
+html {
+    font-size: 14px;
+}
+
+body {
+    background-color: lightgray;
+    font-family: "Valley Sans", serif;
+}
+
+h1 {
+    font-size: 3rem
+}
+
+h3 {
+    font-size: 2rem
+}
+
+fieldset {
+    font-size: 2rem
+}
+
+#redtext {
+    color:red
+}
+
+#greentext {
+    color:green
+}

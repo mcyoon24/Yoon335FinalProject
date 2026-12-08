@@ -1,0 +1,39 @@
+<!-- DO NOT MODIFY THIS FILE -->
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title>Teambuilder</title>
+    <link rel="stylesheet" href="/styles/style.css" type="text/css">	
+	<style>
+        @import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+
+<body>
+	<h1>Build Your Team</h1>
+	<form action="http://localhost:5000/displayTeam" method="post">
+		<fieldset>
+            <legend>
+                <strong>Team Name</strong>
+            </legend>
+            
+			<label>Name: <input type="text" name="name"/></label>
+		</fieldset>
+
+		<fieldset>
+			<legend>Select Agents</legend>
+			<select name="agentsSelected" multiple>
+				<%- agents %>
+			</select>
+		</fieldset>
+
+		<br>
+		<input type="reset" />
+		<input type="submit" value="Build Team"/>
+	</form>
+	<a href="/">HOME</a>
+</body>
+
+</html>

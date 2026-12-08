@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title>View Teams</title>
+    <link rel="stylesheet" href="/styles/style.css" type="text/css">
+	<style>
+        @import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+
+<body>
+	<h1>Select Your Team</h1>
+	<form action="http://localhost:5000/selectedTeam" method="post">
+		<fieldset>
+			<legend>Select Team</legend>
+			<select name="teamSelected">
+				<%- teams %>
+			</select>
+		</fieldset>
+
+		<br>
+		<input type="reset" />
+		<input type="submit" value="View Team"/>
+	</form>
+	<a href="/">HOME</a>
+</body>
+
+</html>
